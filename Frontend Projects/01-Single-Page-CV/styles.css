@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: #000000;
+    background-color: #ffffff;
+    max-width: 750px;
+    margin: 32px auto;
+    padding: 24px 32px 48px 56px;
+    line-height: 1.5;
+}
+
+header::before {
+    content: "";
+    display: block;
+    width: 85%;
+    border-top: 2.5px solid #1a1a1a;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+header h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #2e8b3c;
+    margin-bottom: 16px;
+}
+
+.infoContanto address {
+    font-style: normal;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+.infoContanto p {
+    margin: 0;
+}
+
+.container {
+    margin-bottom: 28px;
+}
+
+.container h2 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #2e8b3c;
+    margin-bottom: 8px;
+}
+
+.container h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1a66b8;
+    margin-bottom: 3px;
+}
+
+.container p {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.container ul {
+    margin-left: 20px;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.container li {
+    margin-bottom: 3px;
+}
+
+.container a {
+    color: #1a66b8;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 16px;
+        padding: 16px 16px 32px 24px;
+    }
+
+    header::before {
+        width: 100%;
+    }
+}
